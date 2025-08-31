@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+    }
+    header {
+      background: #161b22;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #58a6ff;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.2rem;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    section h2 {
+      color: #58a6ff;
+      border-bottom: 2px solid #30363d;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+    .about img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      display: block;
+      margin: auto;
+    }
+    .skills ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skills li {
+      background: #21262d;
+      padding: 10px 15px;
+      border-radius: 8px;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: #21262d;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    .project-card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .resume a, .contact a {
+      display: inline-block;
+      background: #58a6ff;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+    footer {
+      background: #161b22;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Akash Singh</h1>
+    <p>Web Developer | Java & Python Enthusiast</p>
+  </header>
+
+  <!-- About -->
+  <section class="about">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="My Photo">
+    <p>Hello! I'm Akash Singh, a Computer Science student and passionate developer. 
+       I enjoy creating projects in Java, Python, and web development. 
+       I also have experience in Flutter and MERN stack.</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Java</li>
+      <li>Python</li>
+      <li>HTML, CSS, JS</li>
+      <li>Flutter</li>
+      <li>MERN Stack</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <img src="project1.jpg" alt="Project 1">
+      <h3>Notes App</h3>
+      <p>A Flutter-based notes app with clean UI and local storage.</p>
+    </div>
+    <div class="project-card">
+      <img src="project2.jpg" alt="Project 2">
+      <h3>E-commerce Website</h3>
+      <p>A responsive shopping website with product listings and cart system.</p>
+    </div>
+    <div class="project-card">
+      <img src="project3.jpg" alt="Project 3">
+      <h3>Pokémon Wiki</h3>
+      <p>A fun Pokémon website with animations, filters, and dark theme.</p>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section class="resume">
+    <h2>Resume</h2>
+    <p>Download my resume below:</p>
+    <a href="resume.pdf" target="_blank">Download Resume</a>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <p>Email: akashsingh2772002@gmail.com</p>
+    <!-- <p>Phone: +91 63</p> -->
+    <a href="mailto:akashsingh2772002@gmail.com">Send Email</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Akash Singh. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
